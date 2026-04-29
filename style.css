@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    background-image: url(download\ \(9\).jpg);
+    font-family: Arial, Helvetica, sans-serif;
+    background-position: center;
+    background-size: cover;
+   
+}
+
+.card-container{
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    
+}
+
+.card{
+    height: 430px;
+    background-color:#5e1a9d2b;
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    text-align: center;
+    border: none;
+}
+
+.card h1{
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 50px;
+    color: rgb(255, 255, 255);
+}
+
+.card h5{
+    display: flex;
+    margin: 10px;
+    color: rgb(255, 255, 255);
+    
+}
+
+.card input{
+    width: 280px;
+    height: 35px ;
+    border-radius: 5px;
+    /* color: rgb(255, 255, 255); */
+    border: none;
+}
+
+.card a{
+    text-decoration: none;
+    color: aqua;
+}
+
+.card button{
+    background-color: rgb(136, 0, 255);
+    margin:10px;
+    width: 260px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.card h3{
+    color: rgb(255, 255, 255);
+    padding: 50px;
+}
